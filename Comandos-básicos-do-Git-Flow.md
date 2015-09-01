@@ -14,7 +14,3 @@ Pressione ENTER até finalizar o fluxo do comando.
 ### Demais comandos
 
 Para a minha felicidade, o Git Flow já possui uma documentação fácil de entender, a qual pode ser acessada [aqui](http://danielkummer.github.io/git-flow-cheatsheet/index.pt_BR.html).
-
-```
-git flow init
-```
