@@ -85,5 +85,10 @@ Envie para o repositório no GitHub:
 git push [origin <nome_da_branch>]
 ```
 
+### Mergear sua branch com a branch develop
 
+```
+git checkout <sua_branch>
+git merge origin develop
+```
 
