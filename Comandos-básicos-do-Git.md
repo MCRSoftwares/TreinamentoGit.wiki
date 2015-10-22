@@ -25,11 +25,23 @@ git branch <nome_da_branch>
 git checkout <nome_da_branch>
 ```
 
+Ou, para criar e mudar para a nova branch:
+
+```
+git checkout -b <nome_da_branch>
+```
+
 Exemplo:
 
 ```
 git branch PROJETAO-10
 git checkout PROJETAO-10
+```
+
+Ou
+
+```
+git checkout -b PROJETAO-10 
 ```
 
 ### Removendo uma Branch (local)
@@ -91,4 +103,3 @@ git push [origin <nome_da_branch>]
 git checkout <sua_branch>
 git merge origin develop
 ```
-
